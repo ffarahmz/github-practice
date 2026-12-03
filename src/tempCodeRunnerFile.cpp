@@ -16,7 +16,7 @@ string dataSuhu(float suhu){
 string dataKelembaban(float kelembaban){
     if (kelembaban > 80){
         return "HIGH HUMIDITY";
-    } else if (kelembaban > 40 && kelembaban < 80){ 
+    } else if (kelembaban >= 40 && kelembaban < 80){ 
         return "NORMAL HUMIDITY";
     } else if (kelembaban <40) {
         return "LOW HUMIDITY";
