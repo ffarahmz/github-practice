@@ -1,11 +1,12 @@
 #include <iostream>
+#include <string>
 
 using namespace std;
 
 float suhu, kelembaban;
 
-string dataSuhu(){
-    if (suhu >= 35){
+string dataSuhu(float suhu){
+    if (suhu > 35){
         return "WARNING";
     } else { 
         return "NORMAL";
@@ -25,7 +26,7 @@ int main() {
     cout<<"Temperature : "<<suhu<<" C"<<endl;
     cout<<"Humidity : "<<kelembaban<<" %"<<endl;
 
-    cout<<"Sensor Status : "<<  dataSuhu()  <<endl;
+    cout<<"Sensor Status : "<<  dataSuhu(suhu)  <<endl;
     cout<<"=========================================="<<endl;
 
 }
