@@ -6,7 +6,7 @@ using namespace std;
 float suhu, kelembaban;
 
 string dataSuhu(float suhu){
-    if (suhu > 35){
+    if (suhu > 40){
         return "WARNING";
     } else { 
         return "NORMAL";
